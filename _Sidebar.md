@@ -2,24 +2,25 @@
 
 **Getting started**
 
-*   [Installation (README)](https://github.com/UAMS-Web/statamic-alpine-csp-forms#installation)
-*   [Walkthrough](Walkthrough)
+*   [Installation](Installation)
+*   [Your first Alpine CSP form](Your-first-Alpine-CSP-form)
 
 **Guides**
 
-*   [Task guide](Task-guide)
+*   [Selecting the driver on a form](Selecting-the-driver-on-a-form)
+
+**Reference**
+
+*   [Driver reference](Driver-reference)
+*   [README](https://github.com/UAMS-Web/statamic-alpine-csp-forms#readme)
 
 **Troubleshooting**
 
 *   [Troubleshooting](Troubleshooting)
 
-**Reference**
-
-*   [Reference](Reference)
-*   [README](https://github.com/UAMS-Web/statamic-alpine-csp-forms#readme)
-
 **Project**
 
+*   [Development](Development)
 *   [Project](Project)
 *   [Report a problem](https://github.com/UAMS-Web/statamic-alpine-csp-forms/issues)
 *   [Releases](https://github.com/UAMS-Web/statamic-alpine-csp-forms/releases)
