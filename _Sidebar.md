@@ -8,10 +8,12 @@
 **Guides**
 
 *   [Selecting the driver on a form](Selecting-the-driver-on-a-form)
+*   [Registering a custom condition](Registering-a-custom-condition)
 
 **Reference**
 
 *   [Driver reference](Driver-reference)
+*   [Configuration](Configuration)
 *   [README](https://github.com/UAMS-Web/aether-alpine-csp-forms#readme)
 
 **Troubleshooting**
