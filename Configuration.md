@@ -1,4 +1,4 @@
-Written against v0.3.3.
+Written against v0.4.0.
 
 The add-on has no settings. Its configuration file exists so a host can publish and extend it later, and it returns an empty array.
 
@@ -26,6 +26,6 @@ Publishing is optional, and nothing the add-on does reads a key from the file. A
 
 ## What the add-on does not register
 
-The service provider registers two form JS drivers, `alpine_csp` and `alpine_precognition_csp`, and leaves Statamic's stock `alpine` and `alpine_precognition` drivers in place for any form that still selects them. The add-on adds no routes, Antlers tags, commands, permissions, Control Panel screens or fieldtypes. It declares a Vite build for the Control Panel, `resources/js/cp.js` and `resources/css/cp.css`, whose entry point registers no components yet.
+The service provider registers two form JS drivers, `alpine_csp` and `alpine_precognition_csp`, and leaves Statamic's stock `alpine` and `alpine_precognition` drivers in place for any form that still selects them. The add-on adds no routes, Antlers tags, commands, permissions, Control Panel screens or field types. It declares a Vite build for the Control Panel, `resources/js/cp.js` and `resources/css/cp.css`, whose entry point registers no components yet.
 
 For what the driver changes in a form's markup, see the [Driver reference](Driver-reference).
